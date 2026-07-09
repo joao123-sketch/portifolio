@@ -1,0 +1,1938 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfólio Pessoal de João Victor de Souza Pereira - Economista e Analista de Dados. Uma fusão entre a análise de dados moderna e o rigor da pesquisa acadêmica.">
+    <title>João Victor de Souza Pereira | Portfólio Cyber-Acadêmico</title>
+
+    <!-- Link para Folha de Estilo Customizada -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Biblioteca lz-string para compressão de URLs de compartilhamento -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lz-string/1.4.4/lz-string.min.js"></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO (Estilo Capa de Artigo Científico / IDE Header) -->
+    <header class="cyber-header editable-section" id="section-header">
+        <button class="admin-btn edit-overlay-btn" onclick="openEditHeaderModal()"><span class="edit-icon">✎</span>
+            Editar Cabeçalho</button>
+        <div class="container" id="header-render-target">
+            <div class="header-inner">
+            </div>
+            <h1 class="header-name">João Victor de Souza Pereira</h1>
+            <p class="header-subtitle">Economista | Analista de Dados | Programador </p>
+
+            <div class="header-meta">
+                <div class="meta-item">
+                    <strong>Formação:</strong> UFC - Campus Sobral
+                </div>
+                <div class="meta-item">
+                    <strong>Foco:</strong> Teoria Econômica & Ciência de Dados
+                </div>
+                <div class="meta-item">
+                    <strong>Ferramentas:</strong> R - Python - SQL - BI - Excel
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- DIVISOR ACADÊMICO -->
+    <hr class="academic-divider">
+
+    <!-- SEÇÃO 1: SOBRE MIM -->
+    <section id="sobre" class="editable-section">
+        <button class="admin-btn edit-overlay-btn" onclick="openEditAboutModal()"><span class="edit-icon">✎</span>
+            Editar Sobre Mim</button>
+        <div class="container">
+            <h2 class="section-title" data-section-num="1.0">Sobre Mim</h2>
+            <div id="about-render-target">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            Graduado em <strong>Ciências Econômicas</strong> pela Universidade Federal do Ceará (UFC) -
+                            Campus Sobral, busco sempre atuar na ponte que interliga a teoria macro e microeconômica à
+                            robustez da análise estatística de dados. Com sólida formação analítica, conduzo
+                            investigações
+                            quantitativas com o rigor de artigos acadêmicos e a agilidade de ferramentas de business
+                            intelligence.
+                        </p>
+                        <p>
+                            Minha trajetória é marcada pela atuação ativa em laboratórios de pesquisa de destaque, como
+                            o
+                            Laboratório de Estudos e Pesquisas em Economia Social (LEPES) e o Centro Lemann. Nesses
+                            ambientes, desenvolvi habilidades práticas para traduzir problemas complexos de políticas
+                            públicas e gestão educacional em dados estruturados, modelagens econométricas e projeções
+                            voltadas à tomada de decisão estratégica.
+                        </p>
+                        <div class="academic-citation">
+                            <span class="citation-text">"A economia sem dados é cega; os dados sem a teoria econômica
+                                são
+                                vazios de direção."</span>
+                            <span class="citation-ref">— Adaptado de Kant & Econometria Aplicada [Regressão ID:
+                                404]</span>
+                        </div>
+                    </div>
+
+                    <div class="cyber-sidebar">
+                        <h3 class="sidebar-title">Áreas de Pesquisa</h3>
+                        <ul class="sidebar-list">
+                            <li>Microeconomia Aplicada</li>
+                            <li>Economia da Educação</li>
+                            <li>Políticas Públicas Sociais</li>
+                            <li>Modelagem de Projeções</li>
+                            <li>Análise Econométrica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVISOR ACADÊMICO -->
+    <hr class="academic-divider">
+
+    <!-- SEÇÃO 2: PROJETOS -->
+    <!-- SEÇÃO 2: PUBLICAÇÕES & PROJETOS -->
+    <section id="projetos" class="editable-section">
+        <div class="container">
+            <h2 class="section-title" data-section-num="2.0">Publicações & Projetos</h2>
+
+            <!-- Abas do Feed -->
+            <div class="feed-tabs">
+                <button class="feed-tab active" id="tab-grid" onclick="switchFeedView('grid')">
+                    <span class="tab-icon">🎛️</span> Grade
+                </button>
+                <button class="feed-tab" id="tab-feed" onclick="switchFeedView('feed')">
+                    <span class="tab-icon">📋</span> Feed Completo
+                </button>
+            </div>
+
+            <div class="projects-grid" id="projects-render-target">
+                <!-- As publicações serão renderizadas dinamicamente como grade ou feed completo -->
+            </div>
+
+            <div class="section-add-wrapper">
+                <button class="admin-btn btn-accent" onclick="openAddPostModal()"><span class="add-icon">✚</span>
+                    Nova Publicação</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVISOR ACADÊMICO -->
+    <hr class="academic-divider">
+
+    <!-- SEÇÃO 3: EDUCAÇÃO (TIMELINE VERTICAL) -->
+    <section id="educacao" class="editable-section">
+        <div class="container">
+            <h2 class="section-title" data-section-num="§ 3.0">Formação Acadêmica</h2>
+
+            <div class="timeline-wrapper" id="education-render-target">
+                <!-- A linha do tempo será renderizada dinamicamente -->
+            </div>
+
+            <div class="section-add-wrapper">
+                <button class="admin-btn btn-accent" onclick="openAddEducationModal()"><span class="add-icon">✚</span>
+                    Adicionar Nova Formação</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVISOR ACADÊMICO -->
+    <hr class="academic-divider">
+
+    <!-- SEÇÃO BÔNUS: TERMINAL DE COMANDO INTERATIVO -->
+    <section id="terminal-bonus" style="padding-top: 2rem; padding-bottom: 5rem;">
+        <div class="container">
+            <div
+                style="background-color: var(--color-bg-card); border: 1px solid var(--color-border-sutil); border-radius: 8px; font-family: var(--font-code); padding: 1.5rem; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                <div
+                    style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(226, 185, 59, 0.1); padding-bottom: 0.75rem; margin-bottom: 1rem; font-size: 0.8rem; color: var(--color-text-muted);">
+                    <span>[Terminal de Consulta Acadêmica - JW-Shell v1.0]</span>
+                    <span style="display: flex; gap: 6px;">
+                        <span
+                            style="display: inline-block; width: 8px; height: 8px; background-color: #ff5f56; border-radius: 50%;"></span>
+                        <span
+                            style="display: inline-block; width: 8px; height: 8px; background-color: #ffbd2e; border-radius: 50%;"></span>
+                        <span
+                            style="display: inline-block; width: 8px; height: 8px; background-color: #27c93f; border-radius: 50%;"></span>
+                    </span>
+                </div>
+                <div id="terminal-output"
+                    style="min-height: 120px; font-size: 0.9rem; line-height: 1.5; color: var(--color-text-main); margin-bottom: 1rem; overflow-y: auto; max-height: 250px;">
+                    <div>Digite <span style="color: var(--color-highlight-primary)">help</span> para ver os comandos
+                        disponíveis sobre João Victor.</div>
+                </div>
+                <div style="display: flex; gap: 0.5rem; align-items: center;">
+                    <span style="color: var(--color-highlight-secondary); font-weight: bold;">joao-victor@ufc:~$</span>
+                    <input type="text" id="terminal-input"
+                        style="flex-grow: 1; background: transparent; border: none; outline: none; color: var(--color-highlight-primary); font-family: var(--font-code); font-size: 0.9rem;"
+                        placeholder="Escreva aqui..." autocomplete="off">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVISOR ACADÊMICO -->
+    <hr class="academic-divider">
+
+    <!-- RODAPÉ (FOOTER) -->
+    <footer class="cyber-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-info">
+                    <h3 class="footer-logo">J. V. S. P.</h3>
+                    <p class="footer-copyright">
+                        &copy; 2026 João Victor de Souza Pereira. Todos os direitos reservados.<br>
+                        Hospedado no GitHub Pages.
+                    </p>
+                </div>
+                <div class="footer-socials">
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                        LinkedIn
+                    </a>
+                    <!-- GitHub -->
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-link">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                        GitHub Repository
+                    </a>
+                    <!-- Email -->
+                    <a href="mailto:joaovictor.pereira@exemplo.com" class="footer-link">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 12.713l-11.985-9.713h23.97l-11.985 9.713zm0 2.574l12-9.725v15.438h-24v-15.438l12 9.725z" />
+                        </svg>
+                        E-mail
+                    </a>
+                    <!-- Painel Admin -->
+                    <a href="#" class="footer-link" id="footer-login-link" onclick="openLoginModal(); return false;">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm9 14H6V10h12v10zm-6-3c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z" />
+                        </svg>
+                        Painel Admin
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CONTAINER DE TOASTS -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- BOTÃO FLUTUANTE DE MODO EDIÇÃO -->
+    <button id="floating-admin-toggle" class="floating-admin-btn" onclick="openLoginModal()">
+        🔑 Modo Edição
+    </button>
+
+    <!-- MODAL DE LOGIN -->
+    <div id="login-modal" class="cyber-modal">
+        <div class="cyber-modal-content">
+            <div class="cyber-modal-header">
+                <h3 class="cyber-modal-title">[Acesso Restrito - JW-Shell Login]</h3>
+                <button class="cyber-modal-close" onclick="closeModal('login-modal')">&times;</button>
+            </div>
+            <div class="cyber-modal-body">
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="login-password">Senha de Acesso</label>
+                    <input type="password" id="login-password" class="cyber-input" placeholder="Digite a senha">
+                </div>
+            </div>
+            <div class="cyber-modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('login-modal')">Cancelar</button>
+                <button class="btn btn-primary" onclick="submitLogin()">Entrar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE CABEÇALHO -->
+    <div id="header-modal" class="cyber-modal">
+        <div class="cyber-modal-content">
+            <div class="cyber-modal-header">
+                <h3 class="cyber-modal-title">Editar Cabeçalho</h3>
+                <button class="cyber-modal-close" onclick="closeModal('header-modal')">&times;</button>
+            </div>
+            <div class="cyber-modal-body">
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-header-name">Nome Completo</label>
+                    <input type="text" id="edit-header-name" class="cyber-input">
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-header-subtitle">Subtítulo / Cargos</label>
+                    <input type="text" id="edit-header-subtitle" class="cyber-input">
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-header-affiliation">Formação</label>
+                    <input type="text" id="edit-header-affiliation" class="cyber-input">
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-header-focus">Foco de Atuação</label>
+                    <input type="text" id="edit-header-focus" class="cyber-input">
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-header-tools">Ferramentas (Separadas por hífen/espaço)</label>
+                    <input type="text" id="edit-header-tools" class="cyber-input" placeholder="R - Python - SQL - BI">
+                </div>
+            </div>
+            <div class="cyber-modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('header-modal')">Cancelar</button>
+                <button class="btn btn-primary" onclick="saveHeaderEdits()">Salvar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL SOBRE MIM -->
+    <div id="about-modal" class="cyber-modal">
+        <div class="cyber-modal-content">
+            <div class="cyber-modal-header">
+                <h3 class="cyber-modal-title">Editar Sobre Mim</h3>
+                <button class="cyber-modal-close" onclick="closeModal('about-modal')">&times;</button>
+            </div>
+            <div class="cyber-modal-body">
+                <div class="cyber-form-group">
+                    <label class="cyber-label">Texto Principal (Sobre Mim)</label>
+                    <div class="editor-toolbar">
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-text-editor', 'bold')"
+                            title="Negrito"><b>B</b></button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-text-editor', 'italic')"
+                            title="Itálico"><i>I</i></button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-text-editor', 'insertUnorderedList')" title="Lista">•
+                            Lista</button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-text-editor', 'createLink')"
+                            title="Adicionar Link">🔗 Link</button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-text-editor', 'removeFormat')"
+                            title="Limpar Formatação">🧹 Limpar</button>
+                    </div>
+                    <div contenteditable="true" id="edit-about-text-editor" class="cyber-rich-editor"></div>
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-about-citation">Citação Acadêmica (Opcional)</label>
+                    <textarea id="edit-about-citation" class="cyber-textarea" rows="2"></textarea>
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-about-citation-ref">Referência da Citação (Opcional)</label>
+                    <input type="text" id="edit-about-citation-ref" class="cyber-input">
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label">Lateral Direita (Áreas de Pesquisa)</label>
+                    <div class="editor-toolbar">
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-sidebar-editor', 'bold')"
+                            title="Negrito"><b>B</b></button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-sidebar-editor', 'italic')"
+                            title="Itálico"><i>I</i></button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-sidebar-editor', 'insertUnorderedList')"
+                            title="Lista">• Lista</button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-sidebar-editor', 'createLink')"
+                            title="Adicionar Link">🔗 Link</button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-about-sidebar-editor', 'removeFormat')"
+                            title="Limpar Formatação">🧹 Limpar</button>
+                    </div>
+                    <div contenteditable="true" id="edit-about-sidebar-editor" class="cyber-rich-editor"></div>
+                </div>
+            </div>
+            <div class="cyber-modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('about-modal')">Cancelar</button>
+                <button class="btn btn-primary" onclick="saveAboutEdits()">Salvar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PUBLICAÇÃO (POST) -->
+    <div id="post-modal" class="cyber-modal">
+        <div class="cyber-modal-content">
+            <div class="cyber-modal-header">
+                <h3 class="cyber-modal-title" id="post-modal-title">Nova Publicação</h3>
+                <button class="cyber-modal-close" onclick="closeModal('post-modal')">&times;</button>
+            </div>
+            <div class="cyber-modal-body">
+                <input type="hidden" id="edit-post-index">
+
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-post-type">Tipo de Publicação</label>
+                    <select id="edit-post-type" class="cyber-input" onchange="togglePostTypeFields()"
+                        style="background-color: var(--color-bg-card); color: var(--color-text-main); border: 1px solid var(--color-border-sutil);">
+                        <option value="photo">Foto + Texto</option>
+                        <option value="video">Vídeo + Texto</option>
+                        <option value="text">Apenas Texto / Nota</option>
+                        <option value="project">Link / Projeto</option>
+                    </select>
+                </div>
+
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-post-title">Título</label>
+                    <input type="text" id="edit-post-title" class="cyber-input"
+                        placeholder="Título chamativo ou título do projeto" required>
+                </div>
+
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-post-category">Categoria / Área</label>
+                    <input type="text" id="edit-post-category" class="cyber-input"
+                        placeholder="ex: Econometria, R, BigQuery, Pessoal" required>
+                </div>
+
+                <div class="cyber-form-group">
+                    <label class="cyber-label">Texto / Legenda da Publicação</label>
+                    <div class="editor-toolbar">
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-post-desc-editor', 'bold')"
+                            title="Negrito"><b>B</b></button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-post-desc-editor', 'italic')"
+                            title="Itálico"><i>I</i></button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-post-desc-editor', 'insertUnorderedList')" title="Lista">•
+                            Lista</button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-post-desc-editor', 'createLink')" title="Adicionar Link">🔗
+                            Link</button>
+                        <button type="button" class="editor-btn"
+                            onclick="execEditorCommand('edit-post-desc-editor', 'removeFormat')"
+                            title="Limpar Formatação">🧹 Limpar</button>
+                    </div>
+                    <div contenteditable="true" id="edit-post-desc-editor" class="cyber-rich-editor"
+                        style="min-height: 140px;"></div>
+                </div>
+
+                <!-- Campo de Vídeo -->
+                <div class="cyber-form-group" id="group-post-video-url" style="display: none;">
+                    <label class="cyber-label" for="edit-post-video-url">URL do Vídeo (YouTube, Vimeo ou link direto
+                        MP4)</label>
+                    <input type="text" id="edit-post-video-url" class="cyber-input"
+                        placeholder="https://www.youtube.com/watch?v=...">
+                </div>
+
+                <!-- Campo de Link / Projeto -->
+                <div class="cyber-form-group" id="group-post-link" style="display: none;">
+                    <label class="cyber-label" for="edit-post-link">URL do Link Externo</label>
+                    <input type="url" id="edit-post-link" class="cyber-input" placeholder="https://github.com/...">
+                </div>
+                <div class="cyber-form-group" id="group-post-link-label" style="display: none;">
+                    <label class="cyber-label" for="edit-post-link-label">Texto do Botão</label>
+                    <input type="text" id="edit-post-link-label" class="cyber-input"
+                        placeholder="ex: Acessar Repositório, Ler Artigo Completo">
+                </div>
+
+                <!-- Campo de Imagem -->
+                <div class="cyber-form-group" id="group-post-image">
+                    <label class="cyber-label">Imagem da Publicação</label>
+                    <div class="image-upload-wrapper" id="project-image-upload-wrapper"
+                        onclick="document.getElementById('project-image-file').click()">
+                        <div class="image-upload-icon">📁</div>
+                        <div class="image-upload-text">Clique para selecionar imagem ou arraste o arquivo</div>
+                        <img id="project-image-preview" class="image-upload-preview" src="" alt="Preview">
+                        <input type="file" id="project-image-file" style="display: none;" accept="image/*">
+                    </div>
+                    <div style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--color-text-muted);">
+                        Ou cole uma URL de imagem externa:
+                        <input type="text" id="edit-project-image-url" class="cyber-input" style="margin-top: 0.25rem;"
+                            placeholder="https://exemplo.com/imagem.png">
+                    </div>
+                </div>
+
+                <div class="cyber-form-group">
+                    <label class="cyber-label">Tags (Pressione Enter para adicionar)</label>
+                    <div class="tags-input-container" id="project-tags-container">
+                        <input type="text" class="tags-input-field" id="project-tags-input"
+                            placeholder="Adicionar tag...">
+                    </div>
+                </div>
+            </div>
+            <div class="cyber-modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('post-modal')">Cancelar</button>
+                <button class="btn btn-primary" onclick="savePostEdits()">Salvar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL FORMAÇÃO ACADÊMICA -->
+    <div id="education-modal" class="cyber-modal">
+        <div class="cyber-modal-content">
+            <div class="cyber-modal-header">
+                <h3 class="cyber-modal-title" id="education-modal-title">Adicionar Formação</h3>
+                <button class="cyber-modal-close" onclick="closeModal('education-modal')">&times;</button>
+            </div>
+            <div class="cyber-modal-body">
+                <input type="hidden" id="edit-education-index">
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-edu-date">Período / Ano</label>
+                    <input type="text" id="edit-edu-date" class="cyber-input" placeholder="ex: 2020 — 2024" required>
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-edu-degree">Grau / Cargo</label>
+                    <input type="text" id="edit-edu-degree" class="cyber-input"
+                        placeholder="ex: Graduação em Ciências Econômicas" required>
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-edu-institution">Instituição / Laboratório</label>
+                    <input type="text" id="edit-edu-institution" class="cyber-input"
+                        placeholder="ex: Universidade Federal do Ceará" required>
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-edu-desc">Descrição</label>
+                    <textarea id="edit-edu-desc" class="cyber-textarea" rows="4" required></textarea>
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-edu-link-label">Texto do Link</label>
+                    <input type="text" id="edit-edu-link-label" class="cyber-input"
+                        placeholder="ex: Ver Credenciais, Ver Diploma">
+                </div>
+                <div class="cyber-form-group">
+                    <label class="cyber-label" for="edit-edu-link-url">URL da Credencial / Alerta</label>
+                    <input type="text" id="edit-edu-link-url" class="cyber-input"
+                        placeholder="Link externo ou deixe 'alert:Mensagem' para simular um popup">
+                </div>
+            </div>
+            <div class="cyber-modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('education-modal')">Cancelar</button>
+                <button class="btn btn-primary" onclick="saveEducationEdits()">Salvar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGICA COMPLETA DE SISTEMA EDITÁVEL -->
+    <script>
+        // CONFIGURAÇÃO DOS DADOS PADRÃO DO PORTFÓLIO
+        const defaultPortfolioData = {
+            password: "271828Jv.",
+            header: {
+                name: "João Victor de Souza Pereira",
+                subtitle: "Economista | Analista de Dados | Programador",
+                affiliation: "UFC - Campus Sobral",
+                focus: "Teoria Econômica & Ciência de Dados",
+                tools: "R - Python - SQL - BI - Excel"
+            },
+            about: {
+                paragraphs: [
+                    "Graduado em Ciências Econômicas pela Universidade Federal do Ceará (UFC) - Campus Sobral, busco sempre atuar na ponte que interliga a teoria macro e microeconômica à robustez da análise estatística de dados. Com sólida formação analítica, conduzo investigações quantitativas com o rigor de artigos acadêmicos e a agilidade de ferramentas de business intelligence.",
+                    "Minha trajetória é marcada pela atuação ativa em laboratórios de pesquisa de destaque, como o Laboratório de Estudos e Pesquisas em Economia Social (LEPES) e o Centro Lemann. Nesses ambientes, desenvolvi habilidades práticas para traduzir problemas complexos de políticas públicas e gestão educacional em dados estruturados, modelagens econométricas e projeções voltadas à tomada de decisão estratégica."
+                ],
+                citation: "A economia sem dados é cega; os dados sem a teoria econômica são vazios de direção.",
+                citationRef: "— Adaptado de Kant & Econometria Aplicada [Regressão ID: 404]",
+                skills: [
+                    "Microeconomia Aplicada",
+                    "Economia da Educação",
+                    "Políticas Públicas Sociais",
+                    "Modelagem de Projeções",
+                    "Análise Econométrica"
+                ]
+            },
+            projects: [
+                {
+                    category: "Banco de Dados",
+                    title: "Análise SQL & BigQuery",
+                    desc: "Construção de consultas complexas e otimizadas para processamento de grandes volumes de dados. Desenvolvimento de rotinas de ETL, agregações temporais avançadas, CTEs e particionamento de tabelas para análise de métricas estruturadas de mercado e economia.",
+                    tags: ["SQL", "BigQuery", "ETL", "DWH"],
+                    linkUrl: "https://github.com",
+                    linkLabel: "Acessar Repositório",
+                    imgUrl: "images/sql_bigquery_analysis.png"
+                },
+                {
+                    category: "Visualização de Dados",
+                    title: "Dashboards Power BI",
+                    desc: "Criação de dashboards gerenciais e relatórios interativos de alto impacto. Modelagem de dados com DAX (Data Analysis Expressions) e Power Query, transformando dados brutos de bancos relacionais e planilhas em insights visuais e dinâmicos para stakeholders.",
+                    tags: ["Power BI", "DAX", "Power Query", "Dashboard"],
+                    linkUrl: "https://github.com",
+                    linkLabel: "Ver Dashboard",
+                    imgUrl: "images/power_bi_dashboards.png"
+                },
+                {
+                    category: "Pesquisa Científica",
+                    title: "Economia da Educação & Delinquência",
+                    desc: "Investigação empírica com foco no impacto educacional sobre os índices de delinquência juvenil. Trabalho de Conclusão de Curso (TCC) baseado em dados censitários e modelos econométricos de regressão de dados em painel, unindo rigor acadêmico a variáveis sociais.",
+                    tags: ["Stata / R", "Econometria", "Censo", "Artigo"],
+                    linkUrl: "https://github.com",
+                    linkLabel: "Ler TCC / PDF",
+                    imgUrl: "images/economics_education_delinquency.png"
+                },
+                {
+                    category: "Planejamento Estratégico",
+                    title: "Gestão Educacional e Projeções",
+                    desc: "Desenvolvimento de algoritmos e modelos estatísticos preditivos para redes de ensino públicas e privadas, fundamentados em metodologias validadas em pesquisas no LEPES e Centro Lemann. Foco na redução da evasão escolar e na otimização de recursos.",
+                    tags: ["Python", "Pandas", "Estatística", "Projeções"],
+                    linkUrl: "https://github.com",
+                    linkLabel: "Ver Estudo de Caso",
+                    imgUrl: "images/educational_management_projections.png"
+                }
+            ],
+            education: [
+                {
+                    date: "2020 — 2024",
+                    degree: "Graduação em Ciências Econômicas",
+                    institution: "Universidade Federal do Ceará (UFC), Campus Sobral",
+                    desc: "Foco acadêmico em Macroeconomia, Microeconomia Aplicada e Econometria. Desenvolvimento de pesquisas voltadas para políticas públicas, economia social e regressões estatísticas avançadas.",
+                    linkLabel: "Ver Diploma",
+                    linkUrl: "alert:Visualização do diploma simulada com sucesso!"
+                },
+                {
+                    date: "2023 — 2024",
+                    degree: "Pesquisador de Dados em Educação Social",
+                    institution: "LEPES (Laboratório de Estudos e Pesquisas em Economia Social)",
+                    desc: "Análise quantitativa de dados educacionais municipais e estaduais. Processamento de dados via Python e SQL para acompanhamento de impacto de projetos sociais pedagógicos.",
+                    linkLabel: "Ver Certificado",
+                    linkUrl: "alert:Visualização do certificado LEPES simulada!"
+                },
+                {
+                    date: "2024 — Presente",
+                    degree: "Pesquisador / Analista de Planejamento",
+                    institution: "Centro Lemann de Liderança para a Equidade na Educação",
+                    desc: "Criação de projeções de matrículas, evasão escolar e monitoramento de políticas educacionais em larga escala utilizando programação R/Python e dashboards interativos.",
+                    linkLabel: "Ver Credenciais",
+                    linkUrl: "alert:Visualização do certificado Centro Lemann simulada!"
+                }
+            ]
+        };
+
+        // WRAPPER SEGURO DE ARMAZENAMENTO (Compatibilidade com file://)
+        const safeStorage = {
+            memory: {},
+            getItem(key) {
+                try {
+                    return localStorage.getItem(key);
+                } catch (e) {
+                    return this.memory[key] || null;
+                }
+            },
+            setItem(key, value) {
+                try {
+                    localStorage.setItem(key, value);
+                } catch (e) {
+                    this.memory[key] = value;
+                }
+            },
+            removeItem(key) {
+                try {
+                    localStorage.removeItem(key);
+                } catch (e) {
+                    delete this.memory[key];
+                }
+            }
+        };
+
+        const safeSession = {
+            memory: {},
+            getItem(key) {
+                try {
+                    return sessionStorage.getItem(key);
+                } catch (e) {
+                    return this.memory[key] || null;
+                }
+            },
+            setItem(key, value) {
+                try {
+                    sessionStorage.setItem(key, value);
+                } catch (e) {
+                    this.memory[key] = value;
+                }
+            },
+            removeItem(key) {
+                try {
+                    sessionStorage.removeItem(key);
+                } catch (e) {
+                    delete this.memory[key];
+                }
+            }
+        };
+
+        // ESTADO DO APLICATIVO
+        let state = {
+            data: null,
+            isShared: false,
+            isAdmin: false,
+            tempTags: [],
+            uploadedImageBase64: "",
+            feedView: "grid"
+        };
+
+        // INICIALIZADOR DO APP
+        function initApp() {
+            // 1. Verificar Hash da URL para Compartilhamento
+            const hash = window.location.hash;
+            if (hash.startsWith('#data=')) {
+                try {
+                    const compressedData = hash.substring(6);
+                    let decompressed = LZString.decompressFromEncodedURIComponent(compressedData);
+
+                    // Fallback para base64 padrão se lz-string falhar
+                    if (!decompressed) {
+                        decompressed = decodeURIComponent(atob(compressedData));
+                    }
+
+                    if (decompressed) {
+                        state.data = JSON.parse(decompressed);
+                        state.isShared = true;
+                        showSharedBanner();
+                    }
+                } catch (e) {
+                    console.error("Falha ao descriptografar dados da URL", e);
+                    showToast("Falha ao carregar dados compartilhados. Exibindo dados locais.", "error");
+                }
+            }
+
+            // 2. Se não carregou da URL, tentar LocalStorage
+            if (!state.data) {
+                const localData = safeStorage.getItem('cyber_portfolio_data');
+                if (localData) {
+                    try {
+                        state.data = JSON.parse(localData);
+                    } catch (e) {
+                        console.error("Falha ao analisar JSON do localStorage", e);
+                    }
+                }
+            }
+
+            // 3. Se ainda não há dados, usar padrão
+            if (!state.data) {
+                state.data = JSON.parse(JSON.stringify(defaultPortfolioData));
+            }
+
+            // 4. Verificar se a sessão está autenticada (Admin)
+            if (safeSession.getItem('cyber_portfolio_admin') === 'true') {
+                state.isAdmin = true;
+            }
+
+            // 5. Adicionar container do Toast se não existir
+            if (!document.getElementById('toast-container')) {
+                const tc = document.createElement('div');
+                tc.id = 'toast-container';
+                tc.className = 'toast-container';
+                document.body.appendChild(tc);
+            }
+
+            // 5.5 Migrar dados antigos de projetos para o novo formato de posts
+            if (state.data) {
+                if (!state.data.posts) {
+                    if (state.data.projects) {
+                        state.data.posts = state.data.projects.map(proj => ({
+                            type: 'project',
+                            title: proj.title,
+                            category: proj.category,
+                            desc: proj.desc,
+                            imgUrl: proj.imgUrl,
+                            linkUrl: proj.linkUrl,
+                            linkLabel: proj.linkLabel,
+                            tags: proj.tags || [],
+                            date: new Date().toLocaleDateString('pt-BR')
+                        }));
+                        delete state.data.projects;
+                    } else {
+                        state.data.posts = [];
+                    }
+                    saveState();
+                }
+            }
+
+            // 5.7 Sincronizar senha do localStorage com a do código-fonte se houver diferença
+            if (state.data && state.data.password !== defaultPortfolioData.password) {
+                state.data.password = defaultPortfolioData.password;
+                saveState();
+            }
+
+            // 6. Renderizar Tudo
+            renderAll();
+            toggleAdminUI();
+            setupGlobalEvents();
+        }
+
+        // RENDERIZAR TODOS OS COMPONENTES
+        function renderAll() {
+            renderHeader();
+            renderAbout();
+            renderPosts();
+            renderEducation();
+        }
+
+        // RENDERIZAR CABEÇALHO
+        function renderHeader() {
+            const target = document.getElementById('header-render-target');
+            if (!target) return;
+
+            const h = state.data.header;
+            const profileImg = h.avatar || 'images/profile_default.png';
+
+            target.innerHTML = `
+                <div class="profile-container">
+                    <div class="profile-avatar-wrapper">
+                        <img id="profile-avatar-img" src="${profileImg}" alt="Foto de Perfil" onerror="this.onerror=null; this.src='https://via.placeholder.com/150';">
+                        <div class="profile-avatar-overlay" onclick="triggerProfileImageUpload()">
+                            <span class="camera-icon">📷</span>
+                        </div>
+                        <input type="file" id="profile-image-file" style="display: none;" accept="image/*">
+                    </div>
+                    <div class="profile-info-wrapper">
+                        <div class="header-inner"></div>
+                        <h1 class="header-name">${h.name}</h1>
+                        <p class="header-subtitle">${h.subtitle}</p>
+
+                        <div class="header-meta">
+                            <div class="meta-item">
+                                <strong>Formação:</strong> ${h.affiliation}
+                            </div>
+                            <div class="meta-item">
+                                <strong>Foco:</strong> ${h.focus}
+                            </div>
+                            <div class="meta-item">
+                                <strong>Ferramentas:</strong> ${h.tools}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            setupProfileImageUpload();
+        }
+
+        // RENDERIZAR SOBRE MIM
+        function renderAbout() {
+            const target = document.getElementById('about-render-target');
+            if (!target) return;
+
+            const ab = state.data.about;
+
+            // Parágrafos do Sobre Mim
+            let paragraphsHtml = '';
+            if (ab.text !== undefined) {
+                paragraphsHtml = ab.text;
+            } else if (ab.paragraphs && ab.paragraphs.length > 0) {
+                ab.paragraphs.forEach((p) => {
+                    paragraphsHtml += `<p>${p}</p>`;
+                });
+            }
+
+            // Lateral Direita (Áreas de Pesquisa)
+            let sidebarHtml = '';
+            if (ab.sidebarHtml !== undefined) {
+                sidebarHtml = ab.sidebarHtml;
+            } else {
+                let skillsHtml = '';
+                if (ab.skills && ab.skills.length > 0) {
+                    ab.skills.forEach(s => {
+                        skillsHtml += `<li>${s}</li>`;
+                    });
+                }
+                sidebarHtml = `
+                    <h3 class="sidebar-title">Áreas de Pesquisa</h3>
+                    <ul class="sidebar-list">
+                        ${skillsHtml}
+                    </ul>
+                `;
+            }
+
+            let citationHtml = '';
+            if (ab.citation || ab.citationRef) {
+                citationHtml = `
+                    <div class="academic-citation">
+                        ${ab.citation ? `<span class="citation-text">"${ab.citation}"</span>` : ''}
+                        ${ab.citationRef ? `<span class="citation-ref">${ab.citationRef}</span>` : ''}
+                    </div>
+                `;
+            }
+
+            target.innerHTML = `
+                <div class="about-grid">
+                    <div class="about-text">
+                        ${paragraphsHtml}
+                        ${citationHtml}
+                    </div>
+                    <div class="cyber-sidebar">
+                        ${sidebarHtml}
+                    </div>
+                </div>
+            `;
+        }
+
+        // RENDERIZAR PUBLICAÇÕES & PROJETOS (GRID / FEED)
+        function renderPosts() {
+            const target = document.getElementById('projects-render-target');
+            if (!target) return;
+
+            target.innerHTML = '';
+            const posts = state.data.posts || [];
+
+            if (state.feedView === 'grid') {
+                target.className = 'projects-grid';
+
+                posts.forEach((post, index) => {
+                    const numStr = String(index + 1).padStart(2, '0');
+
+                    let tagsHtml = '';
+                    if (post.tags && post.tags.length > 0) {
+                        post.tags.forEach(t => {
+                            tagsHtml += `<span class="tech-tag">${t}</span>`;
+                        });
+                    }
+
+                    const adminActions = state.isAdmin ? `
+                        <div class="card-actions-wrapper">
+                            <button class="card-btn" onclick="openEditPostModal(${index})" title="Editar Publicação">✎</button>
+                            <button class="card-btn btn-delete" onclick="deletePost(${index})" title="Excluir Publicação">✕</button>
+                        </div>
+                    ` : '';
+
+                    // Thumbnail image logic
+                    let imgUrl = 'images/sql_bigquery_analysis.png';
+                    if (post.type === 'photo' || post.type === 'project') {
+                        imgUrl = post.imgUrl || imgUrl;
+                    } else if (post.type === 'video') {
+                        imgUrl = 'images/educational_management_projections.png';
+                    } else {
+                        imgUrl = 'images/power_bi_dashboards.png';
+                    }
+
+                    const card = document.createElement('article');
+                    card.className = 'project-card';
+                    card.innerHTML = `
+                        ${adminActions}
+                        <div class="project-image-wrapper" onclick="switchFeedView('feed', ${index})" style="cursor: pointer;">
+                            <div class="project-grid-overlay"></div>
+                            <img src="${imgUrl}" alt="${post.title}" class="project-img" onerror="this.src='images/sql_bigquery_analysis.png'">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-category">${post.category ? post.category.toUpperCase() : post.type.toUpperCase()}</span>
+                                <span class="project-num">[${numStr}]</span>
+                            </div>
+                            <h3 class="project-title" onclick="switchFeedView('feed', ${index})" style="cursor: pointer;">${post.title}</h3>
+                            <div class="project-desc">${post.desc ? post.desc.replace(/<[^>]*>/g, '').substring(0, 150) + '...' : ''}</div>
+                            <div class="project-tags">
+                                ${tagsHtml}
+                            </div>
+                            <div class="project-links">
+                                ${post.type === 'project' && post.linkUrl ? `<a href="${post.linkUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">${post.linkLabel || 'Acessar'}</a>` : ''}
+                                <button class="btn btn-secondary" onclick="switchFeedView('feed', ${index})">Ver Post</button>
+                            </div>
+                        </div>
+                    `;
+                    target.appendChild(card);
+                });
+            } else {
+                // Feed View (vertical single column layout)
+                target.className = 'posts-feed-column';
+
+                posts.forEach((post, index) => {
+                    let tagsHtml = '';
+                    if (post.tags && post.tags.length > 0) {
+                        post.tags.forEach(t => {
+                            tagsHtml += `<span class="tech-tag">${t}</span>`;
+                        });
+                    }
+
+                    const adminActions = state.isAdmin ? `
+                        <div class="card-actions-wrapper" style="position: absolute; top: 1.5rem; right: 1.5rem;">
+                            <button class="card-btn" onclick="openEditPostModal(${index})" title="Editar Publicação">✎</button>
+                            <button class="card-btn btn-delete" onclick="deletePost(${index})" title="Excluir Publicação">✕</button>
+                        </div>
+                    ` : '';
+
+                    // Render media block based on type
+                    let mediaHtml = '';
+                    if (post.type === 'photo' && post.imgUrl) {
+                        mediaHtml = `
+                            <div class="post-feed-media">
+                                <img src="${post.imgUrl}" alt="${post.title}">
+                            </div>
+                        `;
+                    } else if (post.type === 'video' && post.videoUrl) {
+                        const embedUrl = getVideoEmbedUrl(post.videoUrl);
+                        if (embedUrl.includes('embed') || embedUrl.includes('player.vimeo')) {
+                            mediaHtml = `
+                                <div class="post-feed-media">
+                                    <div class="post-feed-video-wrapper">
+                                        <iframe src="${embedUrl}" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            `;
+                        } else {
+                            mediaHtml = `
+                                <div class="post-feed-media">
+                                    <video src="${embedUrl}" controls style="width: 100%; display: block; border-radius: 6px;"></video>
+                                </div>
+                            `;
+                        }
+                    } else if (post.type === 'project' && post.imgUrl) {
+                        mediaHtml = `
+                            <div class="post-feed-media">
+                                <img src="${post.imgUrl}" alt="${post.title}">
+                            </div>
+                        `;
+                    }
+
+                    const actionBtn = (post.type === 'project' && post.linkUrl) ? `
+                        <a href="${post.linkUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">${post.linkLabel || 'Acessar Link'}</a>
+                    ` : '';
+
+                    const dateStr = post.date || new Date().toLocaleDateString('pt-BR');
+                    const labelStr = post.type === 'project' ? 'PROJETO' : post.type === 'photo' ? 'FOTO' : post.type === 'video' ? 'VÍDEO' : 'TEXTO / NOTA';
+
+                    const card = document.createElement('article');
+                    card.className = 'post-feed-card';
+                    card.id = `post-card-${index}`;
+                    card.innerHTML = `
+                        <div class="post-feed-header">
+                            <span class="post-feed-type-badge">${labelStr} // ${post.category || 'GERAL'}</span>
+                            <span class="post-feed-date">${dateStr}</span>
+                        </div>
+                        ${adminActions}
+                        <h3 class="post-feed-title">${post.title}</h3>
+                        ${mediaHtml}
+                        <div class="post-feed-description">
+                            ${post.desc || ''}
+                        </div>
+                        <div class="post-feed-footer">
+                            <div class="project-tags" style="margin-bottom: 0;">
+                                ${tagsHtml}
+                            </div>
+                            ${actionBtn}
+                        </div>
+                    `;
+                    target.appendChild(card);
+                });
+            }
+        }
+
+        // ALTERNAR VISUALIZAÇÃO DE ABAS (GRADE vs FEED)
+        function switchFeedView(view, focusIndex = null) {
+            state.feedView = view;
+
+            const tabGrid = document.getElementById('tab-grid');
+            const tabFeed = document.getElementById('tab-feed');
+            if (tabGrid && tabFeed) {
+                if (view === 'grid') {
+                    tabGrid.classList.add('active');
+                    tabFeed.classList.remove('active');
+                } else {
+                    tabGrid.classList.remove('active');
+                    tabFeed.classList.add('active');
+                }
+            }
+
+            renderPosts();
+
+            if (view === 'feed' && focusIndex !== null) {
+                setTimeout(() => {
+                    const el = document.getElementById(`post-card-${focusIndex}`);
+                    if (el) {
+                        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }
+                }, 100);
+            }
+        }
+
+        // PARSER DE URL DE VÍDEO (YouTube/Vimeo)
+        function getVideoEmbedUrl(url) {
+            if (!url) return '';
+
+            const ytReg = /(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?)\/|.*[?&]v=)|youtu\.be\/)([^"&?\/ ]{11})/;
+            const ytMatch = url.match(ytReg);
+            if (ytMatch && ytMatch[1]) {
+                return `https://www.youtube.com/embed/${ytMatch[1]}`;
+            }
+
+            const vimeoReg = /vimeo\.com\/(?:channels\/(?:\w+\/)?|groups\/([^\/]*)\/videos\/|album\/(\d+)\/video\/|)(\d+)(?:$|\/|\?)/;
+            const vimeoMatch = url.match(vimeoReg);
+            if (vimeoMatch && vimeoMatch[3]) {
+                return `https://player.vimeo.com/video/${vimeoMatch[3]}`;
+            }
+
+            return url;
+        }
+
+        // GESTÃO DO AVATAR DE PERFIL
+        function triggerProfileImageUpload() {
+            if (!state.isAdmin) return;
+            const fileInput = document.getElementById('profile-image-file');
+            if (fileInput) {
+                fileInput.click();
+            }
+        }
+
+        function setupProfileImageUpload() {
+            const fileInput = document.getElementById('profile-image-file');
+            if (!fileInput) return;
+
+            // Remove existing listener to avoid multiples
+            const newFileInput = fileInput.cloneNode(true);
+            fileInput.parentNode.replaceChild(newFileInput, fileInput);
+
+            newFileInput.addEventListener('change', function (e) {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                if (file.size > 5 * 1024 * 1024) {
+                    showToast("A imagem deve ter menos de 5MB!", "error");
+                    return;
+                }
+
+                const reader = new FileReader();
+                reader.onload = function (event) {
+                    const img = new Image();
+                    img.onload = function () {
+                        const maxDim = 300;
+                        let w = img.width;
+                        let h = img.height;
+
+                        if (w > maxDim || h > maxDim) {
+                            if (w > h) {
+                                h = Math.round(h * maxDim / w);
+                                w = maxDim;
+                            } else {
+                                w = Math.round(w * maxDim / h);
+                                h = maxDim;
+                            }
+                        }
+
+                        const canvas = document.createElement('canvas');
+                        canvas.width = w;
+                        canvas.height = h;
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, w, h);
+
+                        const base64 = canvas.toDataURL('image/jpeg', 0.8);
+                        state.data.header.avatar = base64;
+                        saveState();
+                        renderHeader();
+                        showToast("Foto de perfil atualizada!", "success");
+                    };
+                    img.src = event.target.result;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        // RENDERIZAR TIMELINE (EDUCAÇÃO)
+        function renderEducation() {
+            const target = document.getElementById('education-render-target');
+            if (!target) return;
+
+            target.innerHTML = '';
+
+            const list = state.data.education || [];
+            list.forEach((edu, index) => {
+                const adminActions = state.isAdmin ? `
+                    <div class="card-actions-wrapper">
+                        <button class="card-btn" onclick="openEditEducationModal(${index})" title="Editar Formação">✎</button>
+                        <button class="card-btn btn-delete" onclick="deleteEducation(${index})" title="Excluir Formação">✕</button>
+                    </div>
+                ` : '';
+
+                let linkActionHtml = '';
+                if (edu.linkLabel) {
+                    const url = edu.linkUrl || '#';
+                    if (url.startsWith('alert:')) {
+                        const alertMsg = url.substring(6).replace(/'/g, "\\'");
+                        linkActionHtml = `<a href="#" class="btn btn-secondary" onclick="alert('${alertMsg}'); return false;">${edu.linkLabel}</a>`;
+                    } else {
+                        linkActionHtml = `<a href="${url}" target="_blank" class="btn btn-secondary">${edu.linkLabel}</a>`;
+                    }
+                }
+
+                const item = document.createElement('div');
+                item.className = 'timeline-item';
+                item.innerHTML = `
+                    ${adminActions}
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">${edu.date}</span>
+                        <h3 class="timeline-degree">${edu.degree}</h3>
+                        <p class="timeline-institution">${edu.institution}</p>
+                        <p class="timeline-desc">${edu.desc}</p>
+                        ${linkActionHtml}
+                    </div>
+                `;
+                target.appendChild(item);
+            });
+        }
+
+        // ALTERNAR ESTADO DE ADMIN E INTERFACE
+        function toggleAdminUI() {
+            const btn = document.getElementById('floating-admin-toggle');
+            if (state.isAdmin) {
+                document.body.classList.add('admin-mode-active');
+                createAdminToolbar();
+                if (btn) {
+                    btn.innerHTML = '🔒 Sair do Modo Edição';
+                    btn.setAttribute('onclick', 'logout()');
+                    btn.style.borderColor = '#ff5f56';
+                    btn.style.color = '#ff5f56';
+                    btn.style.boxShadow = '0 0 15px rgba(255, 95, 86, 0.2)';
+                }
+            } else {
+                document.body.classList.remove('admin-mode-active');
+                const bar = document.getElementById('admin-toolbar');
+                if (bar) bar.remove();
+                if (btn) {
+                    btn.innerHTML = '🔑 Modo Edição';
+                    btn.setAttribute('onclick', 'openLoginModal()');
+                    btn.style.borderColor = 'var(--color-highlight-primary)';
+                    btn.style.color = 'var(--color-highlight-primary)';
+                    btn.style.boxShadow = '0 0 15px rgba(0, 210, 211, 0.2)';
+                }
+            }
+
+            renderPosts();
+            renderEducation();
+        }
+
+        // CRIAR A BARRA DO ADMIN NO TOPO
+        function createAdminToolbar() {
+            if (document.getElementById('admin-toolbar')) return;
+
+            const toolbar = document.createElement('div');
+            toolbar.id = 'admin-toolbar';
+            toolbar.className = 'admin-toolbar';
+            toolbar.innerHTML = `
+                <div class="admin-toolbar-title">Modo Autor Ativo</div>
+                <div class="admin-toolbar-actions">
+                    <button class="admin-btn btn-accent" onclick="copyShareLink()">🔗 Copiar Link de Compartilhamento</button>
+                    <button class="admin-btn" onclick="exportBackup()">📥 Backup JSON</button>
+                    <button class="admin-btn" onclick="triggerImportBackup()">📤 Restaurar</button>
+                    <button class="admin-btn" onclick="openChangePasswordModal()">🔑 Senha</button>
+                    <button class="admin-btn btn-danger" onclick="logout()">Sair</button>
+                </div>
+            `;
+            document.body.insertBefore(toolbar, document.body.firstChild);
+        }
+
+        // BANNER DE VISUALIZAÇÃO DE COMPARTILHAMENTO
+        function showSharedBanner() {
+            if (document.getElementById('shared-banner')) return;
+
+            const banner = document.createElement('div');
+            banner.id = 'shared-banner';
+            banner.className = 'shared-banner';
+            banner.innerHTML = `
+                <div class="shared-banner-text">Visualizando portfólio de <strong>${state.data.header.name}</strong></div>
+                <button class="admin-btn btn-accent" onclick="resetToLocal()">Criar Meu Próprio</button>
+            `;
+            document.body.appendChild(banner);
+        }
+
+        // COPIAR LINK DE COMPARTILHAMENTO COMPRIMIDO
+        function copyShareLink() {
+            const baseUrl = window.location.origin + window.location.pathname;
+
+            try {
+                const compressed = LZString.compressToEncodedURIComponent(JSON.stringify(state.data));
+                const shareUrl = baseUrl + '#data=' + compressed;
+
+                navigator.clipboard.writeText(shareUrl).then(() => {
+                    showToast("Link de compartilhamento copiado para a área de transferência!", "success");
+                }).catch(err => {
+                    console.error("Falha ao copiar link", err);
+                    const textArea = document.createElement("textarea");
+                    textArea.value = shareUrl;
+                    document.body.appendChild(textArea);
+                    textArea.select();
+                    document.execCommand("copy");
+                    document.body.removeChild(textArea);
+                    showToast("Link copiado com sucesso!", "success");
+                });
+            } catch (e) {
+                console.error("Falha ao compactar portfólio", e);
+                showToast("Erro ao gerar link de compartilhamento.", "error");
+            }
+        }
+
+        // RESETAR PORTFÓLIO COMPARTILHADO E VOLTAR AO LOCAL/PADRÃO
+        function resetToLocal() {
+            window.location.hash = '';
+            state.isShared = false;
+            state.data = null;
+
+            const local = safeStorage.getItem('cyber_portfolio_data');
+            if (local) {
+                state.data = JSON.parse(local);
+            } else {
+                state.data = JSON.parse(JSON.stringify(defaultPortfolioData));
+            }
+
+            const banner = document.getElementById('shared-banner');
+            if (banner) banner.remove();
+
+            renderAll();
+            showToast("Voltou ao seu portfólio local!");
+        }
+
+        // NOTIFICAÇÃO TOAST
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+
+            const toast = document.createElement('div');
+            toast.className = `cyber-toast toast-${type}`;
+
+            let icon = 'ℹ️';
+            if (type === 'success') icon = '✔️';
+            if (type === 'error') icon = '⚠️';
+
+            toast.innerHTML = `<span>${icon}</span> <span>${message}</span>`;
+            container.appendChild(toast);
+
+            setTimeout(() => toast.classList.add('active'), 50);
+
+            setTimeout(() => {
+                toast.classList.remove('active');
+                setTimeout(() => toast.remove(), 300);
+            }, 4000);
+        }
+
+        // AÇÕES DE MODAIS
+        function openModal(id) {
+            const m = document.getElementById(id);
+            if (m) m.classList.add('active');
+        }
+
+        function closeModal(id) {
+            const m = document.getElementById(id);
+            if (m) m.classList.remove('active');
+        }
+
+        // LOGIN ADMIN
+        function openLoginModal() {
+            openModal('login-modal');
+            document.getElementById('login-password').focus();
+        }
+
+        function submitLogin() {
+            const passInput = document.getElementById('login-password');
+            const pwd = passInput.value;
+            passInput.value = '';
+
+            if (pwd === state.data.password) {
+                state.isAdmin = true;
+                safeSession.setItem('cyber_portfolio_admin', 'true');
+                closeModal('login-modal');
+                toggleAdminUI();
+                showToast("Autenticado com sucesso!", "success");
+            } else {
+                showToast("Senha incorreta!", "error");
+            }
+        }
+
+        function logout() {
+            state.isAdmin = false;
+            safeSession.removeItem('cyber_portfolio_admin');
+            toggleAdminUI();
+            showToast("Você saiu do painel de administração.");
+        }
+
+        // EDITAR CABEÇALHO
+        function openEditHeaderModal() {
+            const h = state.data.header;
+            document.getElementById('edit-header-name').value = h.name;
+            document.getElementById('edit-header-subtitle').value = h.subtitle;
+            document.getElementById('edit-header-affiliation').value = h.affiliation;
+            document.getElementById('edit-header-focus').value = h.focus;
+            document.getElementById('edit-header-tools').value = h.tools;
+            openModal('header-modal');
+        }
+
+        function saveHeaderEdits() {
+            state.data.header = {
+                name: document.getElementById('edit-header-name').value.trim(),
+                subtitle: document.getElementById('edit-header-subtitle').value.trim(),
+                affiliation: document.getElementById('edit-header-affiliation').value.trim(),
+                focus: document.getElementById('edit-header-focus').value.trim(),
+                tools: document.getElementById('edit-header-tools').value.trim()
+            };
+            saveState();
+            renderHeader();
+            closeModal('header-modal');
+            showToast("Cabeçalho atualizado!", "success");
+        }
+
+        // HELPER PARA EXECUTAR COMANDOS WYSIWYG
+        function execEditorCommand(editorId, command) {
+            const editor = document.getElementById(editorId);
+            if (editor) {
+                editor.focus();
+                if (command === 'createLink') {
+                    const url = prompt('Digite a URL do link (ex: https://exemplo.com):');
+                    if (url) {
+                        document.execCommand(command, false, url);
+                    }
+                } else {
+                    document.execCommand(command, false, null);
+                }
+            }
+        }
+
+        // EDITAR SOBRE MIM
+        function openEditAboutModal() {
+            const ab = state.data.about;
+
+            let mainText = '';
+            if (ab.text !== undefined) {
+                mainText = ab.text;
+            } else if (ab.paragraphs && ab.paragraphs.length > 0) {
+                mainText = ab.paragraphs.map(p => `<p>${p}</p>`).join('');
+            }
+            document.getElementById('edit-about-text-editor').innerHTML = mainText;
+
+            document.getElementById('edit-about-citation').value = ab.citation || '';
+            document.getElementById('edit-about-citation-ref').value = ab.citationRef || '';
+
+            let sidebarText = '';
+            if (ab.sidebarHtml !== undefined) {
+                sidebarText = ab.sidebarHtml;
+            } else if (ab.skills && ab.skills.length > 0) {
+                sidebarText = `<h3 class="sidebar-title">Áreas de Pesquisa</h3><ul class="sidebar-list">` +
+                    ab.skills.map(s => `<li>${s}</li>`).join('') +
+                    `</ul>`;
+            } else {
+                sidebarText = `<h3 class="sidebar-title">Áreas de Pesquisa</h3><ul class="sidebar-list"></ul>`;
+            }
+            document.getElementById('edit-about-sidebar-editor').innerHTML = sidebarText;
+
+            openModal('about-modal');
+        }
+
+        function saveAboutEdits() {
+            state.data.about = {
+                text: document.getElementById('edit-about-text-editor').innerHTML,
+                citation: document.getElementById('edit-about-citation').value.trim(),
+                citationRef: document.getElementById('edit-about-citation-ref').value.trim(),
+                sidebarHtml: document.getElementById('edit-about-sidebar-editor').innerHTML
+            };
+            saveState();
+            renderAbout();
+            closeModal('about-modal');
+            showToast("Sobre mim atualizado!", "success");
+        }
+
+        // ADICIONAR / EDITAR PUBLICAÇÃO (POST)
+        function togglePostTypeFields() {
+            const type = document.getElementById('edit-post-type').value;
+            const imgGroup = document.getElementById('group-post-image');
+            const videoGroup = document.getElementById('group-post-video-url');
+            const linkGroup = document.getElementById('group-post-link');
+            const linkLabelGroup = document.getElementById('group-post-link-label');
+
+            if (type === 'photo') {
+                imgGroup.style.display = 'block';
+                videoGroup.style.display = 'none';
+                linkGroup.style.display = 'none';
+                linkLabelGroup.style.display = 'none';
+            } else if (type === 'video') {
+                imgGroup.style.display = 'none';
+                videoGroup.style.display = 'block';
+                linkGroup.style.display = 'none';
+                linkLabelGroup.style.display = 'none';
+            } else if (type === 'text') {
+                imgGroup.style.display = 'none';
+                videoGroup.style.display = 'none';
+                linkGroup.style.display = 'none';
+                linkLabelGroup.style.display = 'none';
+            } else if (type === 'project') {
+                imgGroup.style.display = 'block';
+                videoGroup.style.display = 'none'; // YouTube embedded video url isn't required for standard projects
+                linkGroup.style.display = 'block';
+                linkLabelGroup.style.display = 'block';
+            }
+        }
+
+        function openAddPostModal() {
+            document.getElementById('post-modal-title').innerText = "Nova Publicação";
+            document.getElementById('edit-post-index').value = "-1";
+            document.getElementById('edit-post-type').value = "photo";
+            document.getElementById('edit-post-title').value = "";
+            document.getElementById('edit-post-category').value = "";
+            document.getElementById('edit-post-desc-editor').innerHTML = "";
+            document.getElementById('edit-post-video-url').value = "";
+            document.getElementById('edit-post-link').value = "";
+            document.getElementById('edit-post-link-label').value = "";
+            document.getElementById('edit-project-image-url').value = "";
+
+            state.tempTags = [];
+            state.uploadedImageBase64 = "";
+
+            const previewWrapper = document.getElementById('project-image-upload-wrapper');
+            if (previewWrapper) previewWrapper.classList.remove('has-image');
+            const previewImg = document.getElementById('project-image-preview');
+            if (previewImg) previewImg.src = "";
+
+            togglePostTypeFields();
+            renderTagList('project-tags-container', 'project-tags-input', state.tempTags);
+            openModal('post-modal');
+        }
+
+        function openEditPostModal(index) {
+            const post = state.data.posts[index];
+            if (!post) return;
+
+            document.getElementById('post-modal-title').innerText = `Editar Publicação [${index + 1}]`;
+            document.getElementById('edit-post-index').value = index;
+            document.getElementById('edit-post-type').value = post.type || 'photo';
+            document.getElementById('edit-post-title').value = post.title || '';
+            document.getElementById('edit-post-category').value = post.category || '';
+            document.getElementById('edit-post-desc-editor').innerHTML = post.desc || '';
+            document.getElementById('edit-post-video-url').value = post.videoUrl || '';
+            document.getElementById('edit-post-link').value = post.linkUrl || '';
+            document.getElementById('edit-post-link-label').value = post.linkLabel || '';
+
+            state.tempTags = [...(post.tags || [])];
+
+            const previewWrapper = document.getElementById('project-image-upload-wrapper');
+            const previewImg = document.getElementById('project-image-preview');
+
+            if (post.imgUrl) {
+                if (post.imgUrl.startsWith('data:image')) {
+                    state.uploadedImageBase64 = post.imgUrl;
+                    document.getElementById('edit-project-image-url').value = "";
+                    previewImg.src = post.imgUrl;
+                    previewWrapper.classList.add('has-image');
+                } else {
+                    state.uploadedImageBase64 = "";
+                    document.getElementById('edit-project-image-url').value = post.imgUrl;
+                    previewImg.src = post.imgUrl;
+                    previewWrapper.classList.add('has-image');
+                }
+            } else {
+                state.uploadedImageBase64 = "";
+                document.getElementById('edit-project-image-url').value = "";
+                previewImg.src = "";
+                previewWrapper.classList.remove('has-image');
+            }
+
+            togglePostTypeFields();
+            renderTagList('project-tags-container', 'project-tags-input', state.tempTags);
+            openModal('post-modal');
+        }
+
+        function savePostEdits() {
+            const idx = parseInt(document.getElementById('edit-post-index').value);
+            const type = document.getElementById('edit-post-type').value;
+            const title = document.getElementById('edit-post-title').value.trim();
+            const category = document.getElementById('edit-post-category').value.trim();
+            const desc = document.getElementById('edit-post-desc-editor').innerHTML.trim();
+            const videoUrl = document.getElementById('edit-post-video-url').value.trim();
+            const linkUrl = document.getElementById('edit-post-link').value.trim();
+            const linkLabel = document.getElementById('edit-post-link-label').value.trim();
+
+            let imgUrl = state.uploadedImageBase64 || document.getElementById('edit-project-image-url').value.trim();
+
+            if (!title || !category) {
+                showToast("Preencha todos os campos obrigatórios!", "error");
+                return;
+            }
+
+            const newPost = {
+                type,
+                title,
+                category,
+                desc,
+                tags: [...state.tempTags],
+                videoUrl,
+                linkUrl,
+                linkLabel,
+                imgUrl,
+                date: state.data.posts[idx] ? (state.data.posts[idx].date || new Date().toLocaleDateString('pt-BR')) : new Date().toLocaleDateString('pt-BR')
+            };
+
+            if (!state.data.posts) state.data.posts = [];
+
+            if (idx === -1) {
+                state.data.posts.unshift(newPost);
+                showToast("Publicação adicionada!", "success");
+            } else {
+                state.data.posts[idx] = newPost;
+                showToast("Publicação atualizada!", "success");
+            }
+
+            saveState();
+            renderPosts();
+            closeModal('post-modal');
+        }
+
+        function deletePost(index) {
+            if (confirm(`Tem certeza que deseja excluir a publicação "${state.data.posts[index].title}"?`)) {
+                state.data.posts.splice(index, 1);
+                saveState();
+                renderPosts();
+                showToast("Publicação removida.");
+            }
+        }
+
+        // ADICIONAR / EDITAR TIMELINE (EDUCAÇÃO)
+        function openAddEducationModal() {
+            document.getElementById('education-modal-title').innerText = "Adicionar Nova Formação";
+            document.getElementById('edit-education-index').value = "-1";
+            document.getElementById('edit-edu-date').value = "";
+            document.getElementById('edit-edu-degree').value = "";
+            document.getElementById('edit-edu-institution').value = "";
+            document.getElementById('edit-edu-desc').value = "";
+            document.getElementById('edit-edu-link-label').value = "";
+            document.getElementById('edit-edu-link-url').value = "";
+
+            openModal('education-modal');
+        }
+
+        function openEditEducationModal(index) {
+            const edu = state.data.education[index];
+            if (!edu) return;
+
+            document.getElementById('education-modal-title').innerText = `Editar Formação [${index + 1}]`;
+            document.getElementById('edit-education-index').value = index;
+            document.getElementById('edit-edu-date').value = edu.date;
+            document.getElementById('edit-edu-degree').value = edu.degree;
+            document.getElementById('edit-edu-institution').value = edu.institution;
+            document.getElementById('edit-edu-desc').value = edu.desc;
+            document.getElementById('edit-edu-link-label').value = edu.linkLabel || '';
+            document.getElementById('edit-edu-link-url').value = edu.linkUrl || '';
+
+            openModal('education-modal');
+        }
+
+        function saveEducationEdits() {
+            const idx = parseInt(document.getElementById('edit-education-index').value);
+            const date = document.getElementById('edit-edu-date').value.trim();
+            const degree = document.getElementById('edit-edu-degree').value.trim();
+            const institution = document.getElementById('edit-edu-institution').value.trim();
+            const desc = document.getElementById('edit-edu-desc').value.trim();
+            const linkLabel = document.getElementById('edit-edu-link-label').value.trim();
+            const linkUrl = document.getElementById('edit-edu-link-url').value.trim();
+
+            if (!date || !degree || !institution || !desc) {
+                showToast("Preencha todos os campos obrigatórios!", "error");
+                return;
+            }
+
+            const newEdu = {
+                date,
+                degree,
+                institution,
+                desc,
+                linkLabel: linkLabel || null,
+                linkUrl: linkUrl || null
+            };
+
+            if (!state.data.education) state.data.education = [];
+
+            if (idx === -1) {
+                state.data.education.push(newEdu);
+                showToast("Formação adicionada com sucesso!", "success");
+            } else {
+                state.data.education[idx] = newEdu;
+                showToast("Formação atualizada!", "success");
+            }
+
+            saveState();
+            renderEducation();
+            closeModal('education-modal');
+        }
+
+        function deleteEducation(index) {
+            if (confirm(`Excluir a formação "${state.data.education[index].degree}"?`)) {
+                state.data.education.splice(index, 1);
+                saveState();
+                renderEducation();
+                showToast("Formação removida.");
+            }
+        }
+
+        // ALTERAR SENHA
+        function openChangePasswordModal() {
+            const p = prompt("Digite a nova senha do painel:", state.data.password);
+            if (p !== null) {
+                const val = p.trim();
+                if (val.length < 3) {
+                    showToast("A senha deve ter no mínimo 3 caracteres!", "error");
+                } else {
+                    state.data.password = val;
+                    saveState();
+                    showToast("Senha alterada com sucesso! Lembre-se de salvar suas alterações.", "success");
+                }
+            }
+        }
+
+        // PERSISTIR DADOS NO LOCALSTORAGE
+        function saveState() {
+            safeStorage.setItem('cyber_portfolio_data', JSON.stringify(state.data));
+        }
+
+        // TRATAR UPLOAD E COMPRESSÃO DE IMAGENS
+        function setupImageUpload(fileInputId, previewImgId, uploadWrapperId) {
+            const fileInput = document.getElementById(fileInputId);
+            const previewImg = document.getElementById(previewImgId);
+            const wrapper = document.getElementById(uploadWrapperId);
+
+            if (!fileInput) return;
+
+            fileInput.addEventListener('change', function (e) {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                if (file.size > 5 * 1024 * 1024) {
+                    showToast("A imagem deve ter menos de 5MB!", "error");
+                    return;
+                }
+
+                const reader = new FileReader();
+                reader.onload = function (event) {
+                    const img = new Image();
+                    img.onload = function () {
+                        const maxW = 600;
+                        const maxH = 400;
+                        let w = img.width;
+                        let h = img.height;
+
+                        if (w > maxW || h > maxH) {
+                            if (w / h > maxW / maxH) {
+                                h = Math.round(h * maxW / w);
+                                w = maxW;
+                            } else {
+                                w = Math.round(w * maxH / h);
+                                h = maxH;
+                            }
+                        }
+
+                        const canvas = document.createElement('canvas');
+                        canvas.width = w;
+                        canvas.height = h;
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, w, h);
+
+                        const base64 = canvas.toDataURL('image/jpeg', 0.7);
+                        state.uploadedImageBase64 = base64;
+
+                        previewImg.src = base64;
+                        wrapper.classList.add('has-image');
+                        showToast("Imagem processada e comprimida com sucesso!", "success");
+                    };
+                    img.src = event.target.result;
+                };
+                reader.readAsDataURL(file);
+            });
+
+            wrapper.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                wrapper.style.borderColor = 'var(--color-highlight-primary)';
+            });
+
+            wrapper.addEventListener('dragleave', () => {
+                wrapper.style.borderColor = 'var(--color-border-sutil)';
+            });
+
+            wrapper.addEventListener('drop', (e) => {
+                e.preventDefault();
+                wrapper.style.borderColor = 'var(--color-border-sutil)';
+                const file = e.dataTransfer.files[0];
+                if (file && file.type.startsWith('image/')) {
+                    fileInput.files = e.dataTransfer.files;
+                    const event = new Event('change');
+                    fileInput.dispatchEvent(event);
+                }
+            });
+        }
+
+        // GERENCIADOR DE INPUT DE TAGS
+        function renderTagList(containerId, inputId, tagsArray) {
+            const container = document.getElementById(containerId);
+            const input = document.getElementById(inputId);
+            if (!container || !input) return;
+
+            container.querySelectorAll('.tag-badge').forEach(b => b.remove());
+
+            tagsArray.forEach((tag, idx) => {
+                const badge = document.createElement('span');
+                badge.className = 'tag-badge';
+                badge.innerHTML = `${tag} <span class="tag-badge-remove" onclick="removeTag('${containerId}', '${inputId}', ${idx})">&times;</span>`;
+                container.insertBefore(badge, input);
+            });
+        }
+
+        function removeTag(containerId, inputId, index) {
+            state.tempTags.splice(index, 1);
+            renderTagList(containerId, inputId, state.tempTags);
+        }
+
+        function setupTagInputs() {
+            const setupInput = (inputId, containerId) => {
+                const input = document.getElementById(inputId);
+                if (!input) return;
+
+                input.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ',') {
+                        e.preventDefault();
+                        const val = input.value.trim().replace(/,/g, '');
+                        if (val && !state.tempTags.includes(val)) {
+                            state.tempTags.push(val);
+                            renderTagList(containerId, inputId, state.tempTags);
+                        }
+                        input.value = '';
+                    }
+                });
+            };
+
+            setupInput('about-skills-input', 'about-skills-tags-container');
+            setupInput('project-tags-input', 'project-tags-container');
+        }
+
+        // EXPORTAR E IMPORTAR BACKUPS
+        function exportBackup() {
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(state.data, null, 2));
+            const downloadAnchor = document.createElement('a');
+            downloadAnchor.setAttribute("href", dataStr);
+            downloadAnchor.setAttribute("download", `portfolio_backup_${state.data.header.name.replace(/\s+/g, '_').toLowerCase()}.json`);
+            document.body.appendChild(downloadAnchor);
+            downloadAnchor.click();
+            downloadAnchor.remove();
+            showToast("Arquivo de backup gerado para download!", "success");
+        }
+
+        function triggerImportBackup() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = '.json';
+            input.onchange = function (e) {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = function (evt) {
+                    try {
+                        const parsed = JSON.parse(evt.target.result);
+                        if (parsed.header && parsed.about && parsed.projects && parsed.education) {
+                            state.data = parsed;
+                            saveState();
+                            renderAll();
+                            showToast("Portfólio restaurado com sucesso!", "success");
+                        } else {
+                            showToast("Formato de arquivo de backup inválido!", "error");
+                        }
+                    } catch (err) {
+                        showToast("Erro ao ler o arquivo de backup.", "error");
+                    }
+                };
+                reader.readAsText(file);
+            };
+            input.click();
+        }
+
+        // EVENTOS GLOBAIS
+        function setupGlobalEvents() {
+            window.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    document.querySelectorAll('.cyber-modal.active').forEach(m => m.classList.remove('active'));
+                }
+            });
+
+            document.querySelectorAll('.cyber-modal').forEach(m => {
+                m.addEventListener('click', function (e) {
+                    if (e.target === m) {
+                        m.classList.remove('active');
+                    }
+                });
+            });
+
+            setupImageUpload('project-image-file', 'project-image-preview', 'project-image-upload-wrapper');
+            setupTagInputs();
+        }
+
+        // CARREGAR APLICAÇÃO NO ONLOAD
+        window.addEventListener('DOMContentLoaded', initApp);
+
+        // INTERATIVIDADE DO TERMINAL COM INTEGRAÇÃO DE ESTADO DINÂMICO
+        const terminalInput = document.getElementById('terminal-input');
+        const terminalOutput = document.getElementById('terminal-output');
+
+        function getTerminalCommands() {
+            const h = state.data ? state.data.header : defaultPortfolioData.header;
+            const ab = state.data ? state.data.about : defaultPortfolioData.about;
+            const edu = state.data ? state.data.education : defaultPortfolioData.education;
+
+            const skillsList = ab.skills ? ab.skills.join(', ') : '';
+            const eduBullets = edu ? edu.map(item => `• <strong>${item.degree}</strong> - ${item.institution} (${item.date})`).join('\n') : '';
+
+            return {
+                help: `Comandos válidos:
+<span style="color: var(--color-highlight-secondary)">about</span>      - Exibe resumo profissional
+<span style="color: var(--color-highlight-secondary)">skills</span>     - Lista ferramentas e linguagens
+<span style="color: var(--color-highlight-secondary)">education</span>  - Detalha a formação
+<span style="color: var(--color-highlight-secondary)">login</span>      - Acessa o painel de edição
+<span style="color: var(--color-highlight-secondary)">logout</span>     - Encerra sessão de admin
+<span style="color: var(--color-highlight-secondary)">clear</span>      - Limpa o terminal`,
+
+                about: `<strong>${h.name}</strong>
+${h.subtitle}.
+${ab.paragraphs ? ab.paragraphs[0] : ''}`,
+
+                skills: `Linguagens e Ferramentas dominadas:
+• <strong>Ferramentas no Perfil:</strong> ${h.tools}
+• <strong>Áreas de Pesquisa:</strong> ${skillsList}`,
+
+                education: eduBullets
+            };
+        }
+
+        terminalInput.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                const inputText = terminalInput.value.trim().toLowerCase();
+                terminalInput.value = '';
+
+                // Cria uma linha mostrando o comando digitado
+                const promptLine = document.createElement('div');
+                promptLine.innerHTML = `<span style="color: var(--color-highlight-secondary); font-weight: bold;">joao-victor@ufc:~$</span> ${inputText}`;
+                terminalOutput.appendChild(promptLine);
+
+                // Processa a resposta
+                const responseLine = document.createElement('div');
+                responseLine.style.marginTop = '0.25rem';
+                responseLine.style.marginBottom = '0.75rem';
+
+                const termCmds = getTerminalCommands();
+
+                if (inputText === 'clear') {
+                    terminalOutput.innerHTML = '';
+                } else if (inputText === 'login') {
+                    if (state.isAdmin) {
+                        responseLine.innerHTML = `<span style="color: #27c93f">Você já está logado como autor!</span>`;
+                    } else {
+                        responseLine.innerHTML = `Iniciando console de autenticação...`;
+                        openLoginModal();
+                    }
+                    terminalOutput.appendChild(responseLine);
+                } else if (inputText === 'logout') {
+                    if (state.isAdmin) {
+                        logout();
+                        responseLine.innerHTML = `<span style="color: var(--color-highlight-secondary)">Sessão finalizada.</span>`;
+                    } else {
+                        responseLine.innerHTML = `Nenhuma sessão de administrador ativa.`;
+                    }
+                    terminalOutput.appendChild(responseLine);
+                } else if (termCmds.hasOwnProperty(inputText)) {
+                    responseLine.innerHTML = termCmds[inputText].replace(/\n/g, '<br>');
+                    terminalOutput.appendChild(responseLine);
+                } else if (inputText !== '') {
+                    responseLine.innerHTML = `Comando não reconhecido: <span style="color: #ff5f56">${inputText}</span>. Digite <strong>help</strong> para ver a lista de comandos.`;
+                    terminalOutput.appendChild(responseLine);
+                }
+
+                // Scroll para o fim do terminal
+                terminalOutput.scrollTop = terminalOutput.scrollHeight;
+            }
+        });
+    </script>
+</body>
+
+</html>
