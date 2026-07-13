@@ -1349,6 +1349,7 @@
 
         function saveHeaderEdits() {
             state.data.header = {
+                ...state.data.header,
                 name: document.getElementById('edit-header-name').value.trim(),
                 subtitle: document.getElementById('edit-header-subtitle').value.trim(),
                 affiliation: document.getElementById('edit-header-affiliation').value.trim(),
@@ -1668,6 +1669,14 @@
         // PERSISTIR DADOS NO LOCALSTORAGE
         function saveState() {
             safeStorage.setItem('cyber_portfolio_data', JSON.stringify(state.data));
+            if (state.isShared || state.isAdmin) {
+                try {
+                    const compressed = LZString.compressToEncodedURIComponent(JSON.stringify(state.data));
+                    window.history.replaceState(null, '', '#data=' + compressed);
+                } catch (e) {
+                    console.error("Falha ao atualizar a URL com o estado mais recente:", e);
+                }
+            }
         }
 
         // TRATAR UPLOAD E COMPRESSÃO DE IMAGENS
