@@ -19,7 +19,7 @@ window.PORTFOLIO = {
   perfil: {
     nome: "João Victor de Souza Pereira",
     cargo: "Economista · Analista de Dados · Desenvolvedor Web",
-    frase: "Transformo bases de dados em indicadores, painéis e sistemas que ajudam gestores a decidir.",
+    frase: "",
     local: "Ceará, Brasil",
     foto: "images/foto.jpg",  // deixe "" para mostrar as iniciais
     iniciais: "JV",
@@ -35,13 +35,26 @@ window.PORTFOLIO = {
 
   sobre: [
     "Sou economista pela Universidade Federal do Ceará (Campus Sobral) e analista de dados no Centro Lemann, na equipe de Monitoramento e Avaliação de programas de gestão educacional em municípios parceiros.",
-    "No dia a dia, coleto e consolido bases de redes de ensino, construo indicadores e rubricas, automatizo pipelines em Python e R e entrego painéis e relatórios para secretarias, supervisores e diretores.",
-    "Fora do trabalho, desenho e publico produtos próprios: aplicativos de agendamento, mobilidade e finanças com React, TypeScript e Supabase, do banco de dados à interface."
+    "No dia a dia, coleto e consolido bases de redes de ensino, construo indicadores, índices e rubricas, automatizo pipelines em Python e R e entrego painéis e relatórios para secretarias, supervisores e diretores.",
+    "Também desenho e publico sistemas completos, do banco de dados à interface: acompanhamento escolar com visitas e relatórios, agendamento online com cobrança por Pix, aplicativo de corridas e finanças pessoais com assistente de IA.",
+    "Minha formação em Economia vem com pesquisa aplicada (educação, saúde e segurança), docência como monitor e uma base prévia em finanças, com fluxo de caixa, conciliação e automações em Excel."
+  ],
+
+  // Lista "O que eu faço" (aparece abaixo do texto do Sobre; apague os itens para esconder)
+  sobreLista: [
+    "Coleta, limpeza e integração de bases (MySQL, PostgreSQL, BigQuery, APIs, Censo Escolar, SAEB, IBGE)",
+    "Pipelines ETL e automação de rotinas em Python e R",
+    "Painéis e relatórios em Power BI, Looker Studio, Tableau, Metabase e Streamlit",
+    "Estatística e econometria: regressão, diferenças-em-diferenças, análise multivariada e espacial (QGIS)",
+    "Monitoramento e avaliação de programas e políticas públicas, com indicadores e rubricas",
+    "Sistemas web com React, TypeScript e Supabase, com autenticação e regras de acesso",
+    "IA generativa aplicada: ferramentas de consulta de indicadores e assistentes de apoio à análise",
+    "Boas práticas: versionamento com Git, LGPD e documentação dos dados"
   ],
 
   numeros: [
     { valor: "3", rotulo: "produtos próprios" },
-    { valor: "4", rotulo: "anos de Economia na UFC" },
+    { valor: "4 anos", rotulo: "de Economia na UFC" },
     { valor: "5", rotulo: "ferramentas de BI" },
     { valor: "2026", rotulo: "analista CLT desde julho" }
   ],

@@ -32,6 +32,7 @@
   set("hero-name", esc(p.nome) + "<span class='dot'>.</span>");
   set("hero-role", esc(p.cargo));
   set("hero-phrase", esc(p.frase));
+  show("hero-phrase", !!p.frase);
   set("hero-meta", [p.local, p.disponivel].filter(Boolean).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join(""));
 
   var actions = "";
@@ -43,6 +44,8 @@
 
   // Sobre
   set("sobre-texto", (D.sobre || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join(""));
+  set("sobre-lista", (D.sobreLista || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join(""));
+  show("sobre-lista-wrap", (D.sobreLista || []).length);
   set("numeros", (D.numeros || []).map(function (n) {
     return "<div class='stat'><strong>" + esc(n.valor) + "</strong><span>" + esc(n.rotulo) + "</span></div>";
   }).join(""));
