@@ -21,9 +21,9 @@ window.PORTFOLIO = {
     cargo: "Economista · Analista de Dados · Desenvolvedor Web",
     frase: "Transformo bases de dados em indicadores, painéis e sistemas que ajudam gestores a decidir.",
     local: "Ceará, Brasil",
-    foto: "",            // ex: "images/foto.jpg" (deixe vazio para mostrar as iniciais)
+    foto: "images/foto.jpg",  // deixe "" para mostrar as iniciais
     iniciais: "JV",
-    disponivel: "Aberto a oportunidades em dados, finanças e desenvolvimento web (remoto ou presencial).",
+    disponivel: "",
     curriculo: ""        // ex: "curriculo.pdf"
   },
 

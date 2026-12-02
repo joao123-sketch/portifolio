@@ -27,9 +27,9 @@
   set("brand", esc(p.nome));
   var avatar = p.foto
     ? "<img src='" + safeUrl(p.foto) + "' alt='Foto de " + esc(p.nome) + "'>"
-    : "<span>" + esc(p.iniciais || "") + "</span>";
+    : "<span class='ph-initials'>" + esc(p.iniciais || "") + "</span>";
   set("avatar", avatar);
-  set("hero-name", esc(p.nome));
+  set("hero-name", esc(p.nome) + "<span class='dot'>.</span>");
   set("hero-role", esc(p.cargo));
   set("hero-phrase", esc(p.frase));
   set("hero-meta", [p.local, p.disponivel].filter(Boolean).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join(""));
