@@ -34,6 +34,7 @@ window.PORTFOLIO = {
     instagram: "https://www.instagram.com/joaovictorpereira953/",
     linkedin: "https://www.linkedin.com/in/jo%C3%A3o-victor-de-souza-pereira-0421b2262/",
     github: "https://github.com/joao123-sketch",
+    site: "https://joao123-sketch.github.io/portifolio/",
     // Endereço: edite aqui (rua, número, bairro, CEP). Aparece no site e no currículo exportado.
     endereco: "Guaraciaba do Norte, Ceará, Brasil"
   },

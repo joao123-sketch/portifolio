@@ -29,7 +29,7 @@
     ? "<img src='" + safeUrl(p.foto) + "' alt='Foto de " + esc(p.nome) + "'>"
     : "<span class='ph-initials'>" + esc(p.iniciais || "") + "</span>";
   set("avatar", avatar);
-  set("hero-name", esc(p.nome) + "<span class='dot'>.</span>");
+  set("hero-name", esc(p.nome));
   set("hero-role", esc(p.cargo));
   set("hero-phrase", esc(p.frase));
   show("hero-phrase", !!p.frase);
@@ -91,6 +91,7 @@
   set("cursos", tags(D.cursos));
 
   // Contato
+  function shortUrl(u) { try { return decodeURIComponent(String(u).replace(/^https?:\/\//, "").replace(/\/$/, "")); } catch (e) { return String(u); } }
   function digits(t) { return String(t || "").replace(/\D/g, ""); }
   var rows = [];
   if (c.email) rows.push(["E-mail", "<a href='mailto:" + esc(c.email) + "'>" + esc(c.email) + "</a>"]);
@@ -99,6 +100,7 @@
   if (c.instagram) rows.push(["Instagram", "<a href='" + safeUrl(c.instagram) + "' target='_blank' rel='noopener'>@" + esc(String(c.instagram).replace(/\/+$/, "").split("/").pop()) + "</a>"]);
   if (c.linkedin) rows.push(["LinkedIn", "<a href='" + safeUrl(c.linkedin) + "' target='_blank' rel='noopener'>Ver perfil</a>"]);
   if (c.github) rows.push(["GitHub", "<a href='" + safeUrl(c.github) + "' target='_blank' rel='noopener'>github.com/joao123-sketch</a>"]);
+  if (c.site) rows.push(["Site", "<a href='" + safeUrl(c.site) + "' target='_blank' rel='noopener'>" + esc(shortUrl(c.site)) + "</a>"]);
   if (c.endereco) rows.push(["Endereço", esc(c.endereco)]);
   set("contato-links", rows.map(function (r) {
     return "<div class='crow'><span class='clabel'>" + r[0] + "</span><span class='cval'>" + r[1] + "</span></div>";
@@ -107,29 +109,32 @@
 
   // Currículo (aparece só ao imprimir / exportar em PDF)
   function rli(list) { return "<ul>" + (list || []).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>"; }
-  function shortUrl(u) { try { return decodeURIComponent(String(u).replace(/^https?:\/\//, "").replace(/\/$/, "")); } catch (e) { return String(u); } }
-  var cv = "<header class='cv-head'><div><h1>" + esc(p.nome) + "</h1><p class='cv-role'>" + esc(p.cargo) + "</p><p class='cv-contact'>" +
-    [c.endereco, c.telefone, c.email].filter(Boolean).map(esc).join(" · ") + "<br>" +
-    [c.linkedin, c.github].filter(Boolean).map(function (u) { return esc(shortUrl(u)); }).join(" · ") +
-    "</p></div>" + (p.foto ? "<img src='" + safeUrl(p.foto) + "' alt=''>" : "") + "</header>";
-  if (D.resumo) cv += "<h2>Resumo</h2><p>" + esc(D.resumo) + "</p>";
-  cv += "<h2>Experiência</h2>" + (D.experiencia || []).map(function (e) {
+  var cv = "<header class='cv-head'><div><span class='cv-kicker'>" + esc(p.cargo) + "</span><h1>" + esc(p.nome) + "</h1><ul class='cv-contact'>" +
+    (c.endereco ? "<li><b>Endereço</b>" + esc(c.endereco) + "</li>" : "") +
+    (c.telefone ? "<li><b>Telefone</b>" + esc(c.telefone) + "</li>" : "") +
+    (c.email ? "<li><b>E-mail</b>" + esc(c.email) + "</li>" : "") +
+    (c.site ? "<li><b>Site</b>" + esc(shortUrl(c.site)) + "</li>" : "") +
+    (c.linkedin ? "<li class='wide'><b>LinkedIn</b>" + esc(shortUrl(c.linkedin)) + "</li>" : "") +
+    (c.github ? "<li><b>GitHub</b>" + esc(shortUrl(c.github)) + "</li>" : "") +
+    "</ul></div>" + (p.foto ? "<img src='" + safeUrl(p.foto) + "' alt=''>" : "") + "</header>";
+  if (D.resumo) cv += "<h2><i>01</i>Resumo</h2><p>" + esc(D.resumo) + "</p>";
+  cv += "<h2><i>02</i>Experiência</h2>" + (D.experiencia || []).map(function (e) {
     return "<div class='cv-item'><div class='cv-row'><strong>" + esc(e.cargo) + "</strong><span>" + esc(e.periodo) + "</span></div><div class='cv-org'>" +
       esc(e.organizacao) + (e.obs ? " · " + esc(e.obs) : "") + "</div>" + rli(e.itens) + "</div>";
   }).join("");
-  cv += "<h2>Formação</h2>" + (D.formacao || []).map(function (f) {
+  cv += "<h2><i>03</i>Formação</h2>" + (D.formacao || []).map(function (f) {
     return "<div class='cv-row'><strong>" + esc(f.titulo) + " · " + esc(f.local) + "</strong><span>" + esc(f.periodo) + "</span></div>";
   }).join("");
-  cv += "<h2>Competências</h2>" + (D.competencias || []).map(function (g) {
+  cv += "<h2><i>04</i>Competências</h2>" + (D.competencias || []).map(function (g) {
     return "<p><strong>" + esc(g.grupo) + ":</strong> " + (g.itens || []).map(esc).join(", ") + "</p>";
   }).join("");
-  if ((D.produtos || []).length) cv += "<h2>Projetos próprios</h2>" + D.produtos.map(function (x) {
+  if ((D.produtos || []).length) cv += "<h2><i>05</i>Projetos próprios</h2>" + D.produtos.map(function (x) {
     return "<p><strong>" + esc(x.nome) + ":</strong> " + esc(x.texto) + "</p>";
   }).join("");
-  if ((D.pesquisas || []).length) cv += "<h2>Pesquisas</h2>" + D.pesquisas.map(function (x) {
+  if ((D.pesquisas || []).length) cv += "<h2><i>06</i>Pesquisas</h2>" + D.pesquisas.map(function (x) {
     return "<p><strong>" + esc(x.titulo) + ".</strong> " + esc(x.texto) + "</p>";
   }).join("");
-  if ((D.cursos || []).length) cv += "<h2>Cursos</h2><p>" + D.cursos.map(esc).join(" · ") + "</p>";
+  if ((D.cursos || []).length) cv += "<h2><i>07</i>Cursos</h2><p>" + D.cursos.map(esc).join(" · ") + "</p>";
   set("resume", cv);
 
   // Botões de exportar
