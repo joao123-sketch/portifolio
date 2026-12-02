@@ -37,6 +37,7 @@
 
   var actions = "";
   if (c.email) actions += "<a class='btn primary' href='mailto:" + esc(c.email) + "'>Falar comigo</a>";
+  actions += "<button type='button' class='btn' data-export>Exportar currículo (PDF)</button>";
   if (p.curriculo) actions += "<a class='btn' href='" + safeUrl(p.curriculo) + "' download>Baixar currículo</a>";
   if (c.linkedin) actions += "<a class='btn' href='" + safeUrl(c.linkedin) + "' target='_blank' rel='noopener'>LinkedIn</a>";
   if (c.github) actions += "<a class='btn' href='" + safeUrl(c.github) + "' target='_blank' rel='noopener'>GitHub</a>";
@@ -90,12 +91,51 @@
   set("cursos", tags(D.cursos));
 
   // Contato
-  var contatos = "";
-  if (c.email) contatos += "<a class='btn primary' href='mailto:" + esc(c.email) + "'>" + esc(c.email) + "</a>";
-  if (c.linkedin) contatos += "<a class='btn' href='" + safeUrl(c.linkedin) + "' target='_blank' rel='noopener'>LinkedIn</a>";
-  if (c.github) contatos += "<a class='btn' href='" + safeUrl(c.github) + "' target='_blank' rel='noopener'>GitHub</a>";
-  set("contato-links", contatos);
+  function digits(t) { return String(t || "").replace(/\D/g, ""); }
+  var rows = [];
+  if (c.email) rows.push(["E-mail", "<a href='mailto:" + esc(c.email) + "'>" + esc(c.email) + "</a>"]);
+  if (c.telefone) rows.push(["Telefone", "<a href='tel:+55" + digits(c.telefone) + "'>" + esc(c.telefone) + "</a>"]);
+  if (c.whatsapp) rows.push(["WhatsApp", "<a href='" + safeUrl(c.whatsapp) + "' target='_blank' rel='noopener'>Chamar no WhatsApp</a>"]);
+  if (c.instagram) rows.push(["Instagram", "<a href='" + safeUrl(c.instagram) + "' target='_blank' rel='noopener'>@" + esc(String(c.instagram).replace(/\/+$/, "").split("/").pop()) + "</a>"]);
+  if (c.linkedin) rows.push(["LinkedIn", "<a href='" + safeUrl(c.linkedin) + "' target='_blank' rel='noopener'>Ver perfil</a>"]);
+  if (c.github) rows.push(["GitHub", "<a href='" + safeUrl(c.github) + "' target='_blank' rel='noopener'>github.com/joao123-sketch</a>"]);
+  if (c.endereco) rows.push(["Endereço", esc(c.endereco)]);
+  set("contato-links", rows.map(function (r) {
+    return "<div class='crow'><span class='clabel'>" + r[0] + "</span><span class='cval'>" + r[1] + "</span></div>";
+  }).join("") + "<div class='actions center-actions' style='margin-top:22px'><button type='button' class='btn primary' data-export>Exportar currículo (PDF)</button></div>");
   set("rodape", "&copy; " + new Date().getFullYear() + " " + esc(p.nome));
+
+  // Currículo (aparece só ao imprimir / exportar em PDF)
+  function rli(list) { return "<ul>" + (list || []).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>"; }
+  function shortUrl(u) { try { return decodeURIComponent(String(u).replace(/^https?:\/\//, "").replace(/\/$/, "")); } catch (e) { return String(u); } }
+  var cv = "<header class='cv-head'><div><h1>" + esc(p.nome) + "</h1><p class='cv-role'>" + esc(p.cargo) + "</p><p class='cv-contact'>" +
+    [c.endereco, c.telefone, c.email].filter(Boolean).map(esc).join(" · ") + "<br>" +
+    [c.linkedin, c.github].filter(Boolean).map(function (u) { return esc(shortUrl(u)); }).join(" · ") +
+    "</p></div>" + (p.foto ? "<img src='" + safeUrl(p.foto) + "' alt=''>" : "") + "</header>";
+  if (D.resumo) cv += "<h2>Resumo</h2><p>" + esc(D.resumo) + "</p>";
+  cv += "<h2>Experiência</h2>" + (D.experiencia || []).map(function (e) {
+    return "<div class='cv-item'><div class='cv-row'><strong>" + esc(e.cargo) + "</strong><span>" + esc(e.periodo) + "</span></div><div class='cv-org'>" +
+      esc(e.organizacao) + (e.obs ? " · " + esc(e.obs) : "") + "</div>" + rli(e.itens) + "</div>";
+  }).join("");
+  cv += "<h2>Formação</h2>" + (D.formacao || []).map(function (f) {
+    return "<div class='cv-row'><strong>" + esc(f.titulo) + " · " + esc(f.local) + "</strong><span>" + esc(f.periodo) + "</span></div>";
+  }).join("");
+  cv += "<h2>Competências</h2>" + (D.competencias || []).map(function (g) {
+    return "<p><strong>" + esc(g.grupo) + ":</strong> " + (g.itens || []).map(esc).join(", ") + "</p>";
+  }).join("");
+  if ((D.produtos || []).length) cv += "<h2>Projetos próprios</h2>" + D.produtos.map(function (x) {
+    return "<p><strong>" + esc(x.nome) + ":</strong> " + esc(x.texto) + "</p>";
+  }).join("");
+  if ((D.pesquisas || []).length) cv += "<h2>Pesquisas</h2>" + D.pesquisas.map(function (x) {
+    return "<p><strong>" + esc(x.titulo) + ".</strong> " + esc(x.texto) + "</p>";
+  }).join("");
+  if ((D.cursos || []).length) cv += "<h2>Cursos</h2><p>" + D.cursos.map(esc).join(" · ") + "</p>";
+  set("resume", cv);
+
+  // Botões de exportar
+  Array.prototype.forEach.call(document.querySelectorAll("[data-export]"), function (b) {
+    b.addEventListener("click", function () { window.print(); });
+  });
 
   // Esconde seções vazias
   [["sec-produtos", D.produtos], ["sec-experiencia", D.experiencia], ["sec-pesquisas", D.pesquisas],

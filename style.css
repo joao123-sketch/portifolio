@@ -138,4 +138,33 @@ h1 .dot{color:var(--accent)}
   .block{padding:48px 0}
   .btn{padding:11px 18px}
 }
-@media print{.topbar{display:none}.block{padding:20px 0}.hero{padding-top:20px}}
+/* lista de contatos */
+.contact-list{max-width:560px;margin:26px auto 0;text-align:left}
+.crow{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.clabel{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:#9fb0bd;padding-top:3px}
+.cval{text-align:right;color:#fff}
+.cval a{color:#fff}
+button.btn{font-family:inherit;cursor:pointer}
+@media (max-width:640px){.crow{flex-direction:column;gap:2px}.cval{text-align:left;word-break:break-word}}
+
+/* currículo: só aparece ao imprimir / exportar em PDF */
+.resume{display:none}
+@page{size:A4;margin:14mm 15mm}
+@media print{
+  body{background:#fff;color:#111;font-size:10pt;line-height:1.35}
+  .topbar,main,.foot,noscript{display:none!important}
+  .resume{display:block!important;font-family:Calibri,"Segoe UI",Arial,sans-serif}
+  .resume h1{font-family:var(--serif);font-size:22pt;font-weight:600;margin:0;color:#111}
+  .resume h2{font-family:var(--sans);font-size:10pt;letter-spacing:.12em;text-transform:uppercase;color:#0a4f4f;border-bottom:1.2px solid #bbb;padding-bottom:2px;margin:12px 0 6px}
+  .cv-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+  .cv-head img{width:26mm;height:26mm;object-fit:cover;object-position:50% 25%;border-radius:50%}
+  .cv-role{color:#0a4f4f;font-weight:600;margin:2px 0}
+  .cv-contact{color:#444;font-size:9pt;margin:3px 0 0;word-break:break-all}
+  .cv-item{break-inside:avoid;margin-bottom:6px}
+  .cv-row{display:flex;justify-content:space-between;gap:12px}
+  .cv-row span{color:#555;font-size:9pt;white-space:nowrap}
+  .cv-org{color:#0a4f4f;font-weight:600;font-size:9.5pt}
+  .resume ul{margin:2px 0 0;padding-left:16px}
+  .resume li{margin:1px 0}
+  .resume p{margin:3px 0}
+}

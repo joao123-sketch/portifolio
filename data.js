@@ -29,9 +29,17 @@ window.PORTFOLIO = {
 
   contato: {
     email: "joaovictordesouza123.9@gmail.com",
+    telefone: "(88) 9 8894-1408",
+    whatsapp: "https://wa.link/zbasfa",
+    instagram: "https://www.instagram.com/joaovictorpereira953/",
     linkedin: "https://www.linkedin.com/in/jo%C3%A3o-victor-de-souza-pereira-0421b2262/",
-    github: "https://github.com/joao123-sketch"
+    github: "https://github.com/joao123-sketch",
+    // Endereço: edite aqui (rua, número, bairro, CEP). Aparece no site e no currículo exportado.
+    endereco: "Guaraciaba do Norte, Ceará, Brasil"
   },
+
+  // Resumo curto usado no currículo exportado
+  resumo: "Economista pela Universidade Federal do Ceará e analista de dados no Centro Lemann (Monitoramento e Avaliação). Trabalho com bases educacionais, indicadores, pipelines em R e Python, painéis em Power BI e sistemas web próprios em React, TypeScript e Supabase. Experiência prévia em finanças e pesquisa aplicada em economia da educação.",
 
   sobre: [
     "Sou economista pela Universidade Federal do Ceará (Campus Sobral) e analista de dados no Centro Lemann, na equipe de Monitoramento e Avaliação de programas de gestão educacional em municípios parceiros.",
