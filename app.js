@@ -48,7 +48,7 @@
   set("sobre-lista", (D.sobreLista || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join(""));
   show("sobre-lista-wrap", (D.sobreLista || []).length);
   set("numeros", (D.numeros || []).map(function (n) {
-    return "<div class='stat'><strong>" + esc(n.valor) + "</strong><span>" + esc(n.rotulo) + "</span></div>";
+    return "<div class='stat'><strong>" + esc(n.valor) + "</strong><span>" + esc(n.rotulo) + "</span>" + (n.desc ? "<em>" + esc(n.desc) + "</em>" : "") + "</div>";
   }).join(""));
 
   // Competências
@@ -59,8 +59,12 @@
   // Produtos
   set("produtos", (D.produtos || []).map(function (x) {
     var link = x.link ? "<a class='btn small' href='" + safeUrl(x.link) + "' target='_blank' rel='noopener'>" + esc(x.rotuloLink || "Ver projeto") + "</a>" : "";
+    var shots = (x.imagens || []).length ? "<div class='shots'>" + x.imagens.map(function (i) {
+      return "<img src='" + safeUrl(i) + "' alt='Tela do " + esc(x.nome) + "' loading='lazy'>";
+    }).join("") + "</div>" : "";
+    if (x.logo) shots = "<div class='logo-box'><img src='" + safeUrl(x.logo) + "' alt='Logo do " + esc(x.nome) + "' loading='lazy'></div>";
     return "<article class='card product'><span class='kicker'>" + esc(x.tag) + "</span><h3>" + esc(x.nome) + "</h3><p>" + esc(x.texto) +
-      "</p><div class='chips'>" + tags(x.tecnologias) + "</div>" + link + "</article>";
+      "</p>" + shots + "<div class='chips'>" + tags(x.tecnologias) + "</div>" + link + "</article>";
   }).join(""));
 
   // Experiência

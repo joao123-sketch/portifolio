@@ -62,8 +62,12 @@ window.PORTFOLIO = {
   ],
 
   numeros: [
-    { valor: "3", rotulo: "produtos próprios" },
-    { valor: "5", rotulo: "ferramentas de BI" }
+    { valor: "~100", rotulo: "redes com relatório personalizado", desc: "Antes levava cerca de 2 semanas; hoje, minutos.", semCurriculo: true },
+    { valor: "+5", rotulo: "bases educacionais integradas por API", desc: "Saeb, Ideb, VAAR, Fundeb, Sinopse e outras.", semCurriculo: true },
+    { valor: "3", rotulo: "produtos próprios", desc: "SuaAgenda, Simbora Car e gestão financeira com IA." },
+    { valor: "5", rotulo: "ferramentas de BI", desc: "Power BI, Tableau, Looker Studio, Streamlit e Metabase." },
+    { valor: "9", rotulo: "projetos abertos no GitHub", desc: "Ferramentas e sistemas com código aberto.", semCurriculo: true },
+    { valor: "6", rotulo: "experiências", desc: "Educação, pesquisa, finanças e dados.", semCurriculo: true }
   ],
 
   competencias: [
@@ -81,6 +85,7 @@ window.PORTFOLIO = {
       tag: "Agendamento online",
       texto: "Sistema de agendamento para profissionais e pequenos negócios: página de reserva por link, controle de horários e serviços e painel de gestão para o dono do negócio.",
       tecnologias: ["React", "TypeScript", "Supabase"],
+      imagens: ["images/suaagenda-reserva.webp", "images/suaagenda-painel.webp"],
       link: "",
       rotuloLink: "Ver projeto"
     },
@@ -89,6 +94,7 @@ window.PORTFOLIO = {
       tag: "Mobilidade",
       texto: "Aplicativo de corrida de carro e moto, entrega e viagem entre cidades, com fluxos de passageiro e motorista, acompanhamento de corridas, cálculo de preço e painel administrativo.",
       tecnologias: ["React", "TypeScript", "Supabase"],
+      logo: "images/simbora-logo.png",
       link: "https://github.com/joao123-sketch/simbora_taxi",
       rotuloLink: "Ver código no GitHub"
     },
@@ -97,6 +103,7 @@ window.PORTFOLIO = {
       tag: "Finanças pessoais",
       texto: "Aplicativo que usa inteligência artificial para registrar e categorizar receitas e despesas a partir de mensagens em linguagem natural, com painéis por período e categoria.",
       tecnologias: ["IA generativa", "Automação", "Dashboards"],
+      logo: "images/gestao-financeira-icone.png",
       link: "",
       rotuloLink: "Ver projeto"
     }
