@@ -83,7 +83,7 @@
   // Outros projetos (GitHub)
   set("outros", (D.outros || []).map(function (x) {
     var url = x.repo ? "https://github.com/joao123-sketch/" + encodeURIComponent(x.repo) : (x.link || "");
-    var more = url ? "<a class='more' href='" + safeUrl(url) + "' target='_blank' rel='noopener'>Ver no GitHub &rarr;</a>" : "";
+    var more = "";
     return "<article class='card compact'><h3>" + esc(x.nome) + "</h3><p>" + esc(x.texto) + "</p>" + more + "</article>";
   }).join(""));
 

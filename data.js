@@ -95,8 +95,8 @@ window.PORTFOLIO = {
       texto: "Aplicativo de corrida de carro e moto, entrega e viagem entre cidades, com fluxos de passageiro e motorista, acompanhamento de corridas, cálculo de preço e painel administrativo.",
       tecnologias: ["React", "TypeScript", "Supabase"],
       logo: "images/simbora-logo.png",
-      link: "https://github.com/joao123-sketch/simbora_taxi",
-      rotuloLink: "Ver código no GitHub"
+      link: "",
+      rotuloLink: "Ver projeto"
     },
     {
       nome: "Gestão Financeira com IA",
