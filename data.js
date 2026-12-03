@@ -63,9 +63,7 @@ window.PORTFOLIO = {
 
   numeros: [
     { valor: "3", rotulo: "produtos próprios" },
-    { valor: "4 anos", rotulo: "de Economia na UFC" },
-    { valor: "5", rotulo: "ferramentas de BI" },
-    { valor: "2026", rotulo: "analista CLT desde julho" }
+    { valor: "5", rotulo: "ferramentas de BI" }
   ],
 
   competencias: [
